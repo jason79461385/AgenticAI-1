@@ -10,9 +10,9 @@ load_dotenv()
 # ==========================================
 # 1. Configuration & Setup
 # ==========================================
-API_KEY = os.getenv("OPENAI_API_KEY", "EMPTY")
-BASE_URL = os.getenv("OPENAI_BASE_URL", "http://140.115.54.63:8080/v1")
-MODEL_NAME = os.getenv("MODEL_NAME", "Qwen3.5-27B")
+API_KEY = os.getenv("OPENAI_API_KEY")
+BASE_URL = os.getenv("OPENAI_BASE_URL")
+MODEL_NAME = os.getenv("MODEL_NAME")
 
 client = OpenAI(
     api_key=API_KEY,
